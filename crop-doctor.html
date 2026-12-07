@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Crop Doctor - Rythu Mitra</title>
+<style>
+body{font-family:Arial;margin:0;background:#f2f7f2}
+header{background:#2e7d32;color:white;padding:20px;text-align:center}
+.box{background:white;margin:20px;padding:20px;border-radius:12px}
+input,select{padding:10px;width:90%;margin:10px 0;border:1px solid #ccc;border-radius:8px}
+.btn{background:#2e7d32;color:white;padding:12px 20px;border:none;border-radius:8px}
+a{color:white;text-decoration:none}
+</style>
+</head>
+<body>
+<header><h1>🩺 Crop Doctor</h1><p>Rogam cheppu, Mandu telusuko</p><a href="index.html">⬅ Home ki vellu</a></header>
+
+<div class="box">
+<h3>Mee Panta Enti?</h3>
+<select>
+<option>Tomato</option>
+<option>Onion</option>
+<option>Rice / Vadlu</option>
+<option>Cotton / Patti</option>
+</select>
+
+<h3>Aaku Ela Undi?</h3>
+<select id="rogam">
+<option>Akulu Pachaga ayyayi, Muddalu vachayi</option>
+<option>Akulu Endipoyayi</option>
+<option>Purugu Pattindi</option>
+</select>
+
+<button class="btn" onclick="chudu()">Solution Chudandi</button>
+<p id="ans"></p>
+</div>
+
+<script>
+function chudu(){
+document.getElementById("ans").innerHTML = "<b>Solution:</b> Ee rogam ki Neem Oil + Saaf Powder vadandi. 1 Litre neetiki 5ml kalipi, 3 rojulu okasari kottandi. 2 rojulu varaku pantani koyakandi.";
+}
+</script>
+</body>
+</html>
